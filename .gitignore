@@ -1,0 +1,6 @@
+﻿TrainingImage/
+Attendance/
+StudentDetails/
+*.yml
+*.xlsx
+__pycache__/
